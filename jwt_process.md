@@ -1,4 +1,4 @@
-class BaseWJTService(IBaseJWTService):
+`class BaseWJTService(IBaseJWTService):
     SECRET_KEY
     ALGORITHM
     DEFAULT_EXPIRATION = 45  # minutes
@@ -29,5 +29,5 @@ class EmailTokenService(BaseWJTService):
 
 class ResetPasseordService(BaseWJTService):
     async def create_re_pass_token():
-        pass
+        pass`
 
