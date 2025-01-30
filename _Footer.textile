@@ -4,3 +4,8 @@ poetry add python-dotenv
 
 RunProject 
 fastapi dev app/main.py
+
+
+InitMigration
+alembic revision --autogenerate -m "exemple commit"
+alembic upgrade head
