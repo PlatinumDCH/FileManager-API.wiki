@@ -1,0 +1,16 @@
+```PATH
+add pathRoot -> .env <PATH = path/to/root>
+poetry add python-dotenv```
+
+```RunProject 
+fastapi dev app/main.py```
+
+
+```InitMigration
+alembic revision --autogenerate -m "exemple commit"
+alembic upgrade head```
+
+```RunEmailServise
+cd root
+PYTHONPATH=/path/to/root py app/services/send_message/worker.py```
+
