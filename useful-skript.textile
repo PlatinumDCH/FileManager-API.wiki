@@ -6,14 +6,6 @@ poetry add python-dotenv```
 fastapi dev app/main.py```
 
 
-```InitMigration
-alembic revision --autogenerate -m "exemple commit"
-alembic upgrade head```
-
-```RunEmailServise
-cd root
-PYTHONPATH=/path/to/root py app/services/send_message/worker.py```
-
 ```Check open email
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ngrok http 8000
